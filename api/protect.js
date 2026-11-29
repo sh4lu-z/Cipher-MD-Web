@@ -79,8 +79,8 @@ export default async function handler(req, res) {
     }
 
     const GITHUB_TOKEN = process.env.GITHUB_TOKEN;
-    const REPO_OWNER = process.env.PROTECT_REPO_OWNER || 'sh4lu-z';
-    const REPO_NAME = process.env.PROTECT_REPO_NAME || 'MD-Raw-Data';
+    const REPO_OWNER = 'shalukagimhan';
+    const REPO_NAME = 'MD-Data';
     const FILE_PATH = process.env.PROTECT_FILE_PATH || 'protected_numbers.json';
     const HASH_SALT = process.env.PROTECT_SALT || 'cipher_md_salt_2026';
     const SERVER_SECRET = getServerSecret(HASH_SALT);
