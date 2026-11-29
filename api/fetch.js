@@ -6,7 +6,7 @@ export default async function handler(req, res) {
     const { file, token, t: clientTimeMs } = req.query;
     console.log(`[API] Incoming request received. File: ${file}, Token: ${token}, ClientTime: ${clientTimeMs}`);
 
-    const GITHUB_TOKEN = process.env.GITHUB_TOKEN;
+    const GITHUB_TOKEN = process.env.FETCH_GITHUB_TOKEN;
     const REPO_OWNER = process.env.REPO_OWNER;
     const REPO_NAME = process.env.REPO_NAME;
     const SHARED_SECRET = process.env.SHARED_SECRET;
