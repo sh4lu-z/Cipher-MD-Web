@@ -153,7 +153,8 @@ const translations = {
         toast_protect_success: "Profile protection enabled successfully!",
         toast_unprotect_success: "Profile protection removed successfully!",
         toast_already_protected: "This number is already protected.",
-        toast_not_protected: "This number is not in the protection list."
+        toast_not_protected: "This number is not in the protection list.",
+        protect_toast_invalid: "Please enter a valid phone number."
     },
     si: {
         nav_overview: "දළ විශ්ලේෂණය",
@@ -297,9 +298,12 @@ const translations = {
         toast_protect_success: "ප්‍රොෆයිල් ආරක්ෂාව සාර්ථකව සක්‍රිය කරන ලදී!",
         toast_unprotect_success: "ප්‍රොෆයිල් ආරක්ෂාව සාර්ථකව ඉවත් කරන ලදී!",
         toast_already_protected: "මෙම අංකය දැනටමත් ආරක්ෂිත ලැයිස්තුවේ පවතී.",
-        toast_not_protected: "මෙම අංකය ආරක්ෂිත ලැයිස්තුවේ නොමැත."
+        toast_not_protected: "මෙම අංකය ආරක්ෂිත ලැයිස්තුවේ නොමැත.",
+        protect_toast_invalid: "කරුණාකර වලංගු දුරකථන අංකයක් ඇතුළත් කරන්න."
     }
 };
+
+window.translations = translations;
 
 let currentLang = 'en';
 
